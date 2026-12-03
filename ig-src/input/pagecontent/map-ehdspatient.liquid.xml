@@ -106,7 +106,7 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>dateOfBirth</td>
             <td>source-is-broader-than-target</td>
             <td>Patient</td><td>birthDate</td>
-            <td>The EHDS model uses dateTime; birthDate is a date. A time of birth, when needed, is carried in the birthTime extension.</td>
+            <td>The EHDS model uses dateTime; birthDate is a date. A time of birth, when needed, is carried in the birthTime extension (birthDate.extension:birthTime).</td>
           </tr>
           <tr>
             <td>deceased[x]</td>
