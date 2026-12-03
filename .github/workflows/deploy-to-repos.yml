@@ -33,6 +33,20 @@ jobs:
       - name: Install Sushi
         run: sudo npm install -g fsh-sushi
 
+      - name: Trust the IG template
+        # The IG publisher refuses to run a template that runs scripts unless
+        # it is trusted, and the template of this IG builds on
+        # fhir.base.template, which does. A runner starts without any
+        # settings, so the trust is recorded the way the publisher itself
+        # records it, in the FHIR settings file.
+        run: |
+          settings="$HOME/.fhir/fhir-settings.json"
+          mkdir -p "$(dirname "$settings")"
+          [ -f "$settings" ] || echo '{}' > "$settings"
+          jq '.trustedTemplates = ((.trustedTemplates // []) + ["fhir.base.template"] | unique)' "$settings" > "$settings.new"
+          mv "$settings.new" "$settings"
+          cat "$settings"
+
       - name: Preprocess and validate R4 IG
         run: |
           chmod u+x *.sh
@@ -53,6 +67,20 @@ jobs:
 
       - name: Install Sushi
         run: sudo npm install -g fsh-sushi
+
+      - name: Trust the IG template
+        # The IG publisher refuses to run a template that runs scripts unless
+        # it is trusted, and the template of this IG builds on
+        # fhir.base.template, which does. A runner starts without any
+        # settings, so the trust is recorded the way the publisher itself
+        # records it, in the FHIR settings file.
+        run: |
+          settings="$HOME/.fhir/fhir-settings.json"
+          mkdir -p "$(dirname "$settings")"
+          [ -f "$settings" ] || echo '{}' > "$settings"
+          jq '.trustedTemplates = ((.trustedTemplates // []) + ["fhir.base.template"] | unique)' "$settings" > "$settings.new"
+          mv "$settings.new" "$settings"
+          cat "$settings"
 
       - name: Preprocess and validate R5 IG
         run: |
