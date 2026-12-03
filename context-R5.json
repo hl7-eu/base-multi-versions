@@ -2,6 +2,8 @@
     "isR4": false,
     "isR5": true,
     "fhirVersion": "5.0.0",
+    "ehdsModelsBase": "https://build.fhir.org/ig/EEHRxF/logical-model/en/",
+    "xtehrModelsBase": "https://www.xt-ehr.eu/fhir/models/1.0.0/",
     "r-code": "r5",
     "R-code": "R5",
     "eu-core-r-code": "-r5",
