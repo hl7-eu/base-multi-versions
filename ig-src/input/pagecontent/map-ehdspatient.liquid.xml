@@ -76,25 +76,25 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>identifier</td>
             <td>equivalent</td>
             <td>Patient</td><td>identifier</td>
-            <td>The EHDS model requires at least one identifier (1..*); PatientEuCore allows 0..*.</td>
+            <td class="card-gap">The EHDS model requires at least one identifier (1..*); PatientEuCore allows 0..*.</td>
           </tr>
           <tr>
             <td>identifier.type</td>
             <td>equivalent</td>
             <td>Patient</td><td>identifier.type</td>
-            <td>HL7 Identifier Type, extended in the EHDS model with NI, HI, HIN, SS, REGPID and REGION. Required (1..1) in the EHDS model.</td>
+            <td class="card-gap">HL7 Identifier Type, extended in the EHDS model with NI, HI, HIN, SS, REGPID and REGION. Required (1..1) in the EHDS model; optional (0..1) in PatientEuCore.</td>
           </tr>
           <tr>
             <td>identifier.value</td>
             <td>equivalent</td>
             <td>Patient</td><td>identifier.value</td>
-            <td>Required (1..1) in the EHDS model.</td>
+            <td class="card-gap">Required (1..1) in the EHDS model; optional (0..1) in PatientEuCore.</td>
           </tr>
           <tr>
             <td>identifier.system</td>
             <td>equivalent</td>
             <td>Patient</td><td>identifier.system</td>
-            <td>Required (1..1) in the EHDS model.</td>
+            <td class="card-gap">Required (1..1) in the EHDS model; optional (0..1) in PatientEuCore.</td>
           </tr>
           <tr>
             <td>name</td>
@@ -118,7 +118,7 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>administrativeGender</td>
             <td>equivalent</td>
             <td>Patient</td><td>gender</td>
-            <td>The EHDS model uses CodeableConcept (HL7 Administrative Gender); gender is a code. Required (1..1) in the EHDS model.</td>
+            <td class="card-gap">The EHDS model uses CodeableConcept (HL7 Administrative Gender); gender is a code. Required (1..1) in the EHDS model; optional (0..1) in PatientEuCore.</td>
           </tr>
           <tr>
             <td>genderIdentity</td>

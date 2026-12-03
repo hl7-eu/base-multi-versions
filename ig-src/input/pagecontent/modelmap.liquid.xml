@@ -57,7 +57,7 @@
                 </tr>
             </thead>
             <tbody>
-                <tr class="mapping-to-update">
+                <tr>
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSAddress.html"
@@ -73,7 +73,7 @@
                     </td>
 
                 </tr>
-                <tr class="mapping-to-update">
+                <tr>
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSHumanName.html"
@@ -89,7 +89,7 @@
                     </td>
 
                 </tr>
-                <tr class="mapping-to-update">
+                <tr>
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSTelecom.html"
@@ -140,7 +140,7 @@
                     </td>
 
                 </tr>
-                <tr class="mapping-to-update">
+                <tr>
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSHealthProfessional.html"
@@ -160,7 +160,7 @@
                     </td>
 
                 </tr>
-                <tr class="mapping-to-update">
+                <tr>
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSOrganisation.html"
@@ -176,7 +176,7 @@
                     </td>
 
                 </tr>
-                <tr class="mapping-to-update">
+                <tr>
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSLocation.html"
@@ -192,7 +192,7 @@
                     </td>
 
                 </tr>
-                <tr class="mapping-to-update">
+                <tr>
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSBodyStructure.html"

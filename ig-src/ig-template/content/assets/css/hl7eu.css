@@ -86,6 +86,11 @@ p.lead {
   max-width: 70ch;
 }
 
+/* mapping notes: element required in the logical model but optional in the target profile */
+td.card-gap {
+  background: #fff59d;
+}
+
 /* warning box */
 blockquote.dragon {
   background: #fff1f0;
