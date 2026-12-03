@@ -8,21 +8,27 @@
 
     <!-- <td>✅ Ready for review</td> -->
 
-    <div class="model-map-block">
-        <div class="callout-wrapper">
-            <div class="callout-box">
-                <strong>Ongoing alignment:</strong>The models are expected to continue evolving,
-                with updates incorporated into this Implementation Guide to maintain alignment with
-                the EHDS Implementing Acts.</div>
-        </div>
-    </div>
-
     <h3>EHDS Logical Models → FHIR Profiles</h3>
     <a> </a>
 
+    <blockquote class="stu-note">
+        <p><strong>⚠️ Under public comment:</strong> the EHDS logical information models
+            mapped on this page are currently in public comment. The final version will be
+            published by March 2027, together with the EHDS Implementing Acts. The models, and
+            the profiles of this guide that realise them, may change until then.</p>
+    </blockquote>
+
+    <blockquote class="stu-note">
+        <p><strong>⚠️ Mappings to be updated:</strong> the
+            <span class="mapping-to-update-sample">highlighted</span> rows in the tables below
+            are model maps still referring to the Xt-EHR models: their mapping details have not
+            yet been updated to the EHDS logical models (EEHRxF).</p>
+    </blockquote>
+
     <p>
-        The Xt-EHR Joint Action defines EHDS logical data models for core clinical and
-        administrative concepts. This Implementation Guide provides HL7 FHIR profiles
+        The <a href="{{ ehdsModelsBase }}index.html">EHDS Logical Information Models</a>
+        Implementation Guide (EEHRxF) defines the EHDS logical data models for core clinical
+        and administrative concepts. This Implementation Guide provides HL7 FHIR profiles
         that realise those models.
     </p>
 
@@ -51,7 +57,7 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSAddress.html"
@@ -67,7 +73,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSHumanName.html"
@@ -83,7 +89,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSTelecom.html"
@@ -118,7 +124,7 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSPatient.html"
@@ -134,7 +140,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSHealthProfessional.html"
@@ -154,7 +160,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSOrganisation.html"
@@ -170,7 +176,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSLocation.html"
@@ -186,7 +192,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSBodyStructure.html"
@@ -221,7 +227,7 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSAlert.html"
@@ -237,7 +243,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSAllergyIntolerance.html"
@@ -255,7 +261,7 @@
 
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSCondition.html"
@@ -271,7 +277,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSObservation.html"
@@ -289,7 +295,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSProcedure.html"
@@ -305,7 +311,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSImmunisation.html"
@@ -340,7 +346,7 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSDocument.html"
@@ -359,7 +365,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSDocument.html"
@@ -396,7 +402,7 @@
                 </tr>
             </thead>
             <tbody>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSMedication.html"
@@ -412,7 +418,7 @@
                     </td>
 
                 </tr>
-                <tr>
+                <tr class="mapping-to-update">
                     <td>
                         <a
                             href="{{ ehdsModelsBase }}StructureDefinition-EHDSMedicationUse.html"

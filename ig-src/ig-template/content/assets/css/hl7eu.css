@@ -266,6 +266,21 @@ caption {
       vertical-align: top;
     }
 
+    /* model map rows whose mapping still refers to the Xt-EHR models */
+    .model-map-block .model-index tbody tr.mapping-to-update td,
+    .model-map-block .mapping-to-update-sample {
+      background: #fff8e1;
+    }
+
+    .model-map-block .model-index tbody tr.mapping-to-update td:first-child {
+      box-shadow: inset 4px 0 0 #f0ad4e;
+    }
+
+    .model-map-block .mapping-to-update-sample {
+      padding: 0 4px;
+      border-left: 4px solid #f0ad4e;
+    }
+
     .model-map-block .model-index code {
       background: #eef2ff;
       border: 1px solid #c7d2fe;

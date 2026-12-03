@@ -2,12 +2,11 @@
 <div xmlns="http://www.w3.org/1999/xhtml">
   <head>
     <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
-    <title>EHDSHumanName → HumanName</title>
+    <title>EHDSTelecom → ContactPoint</title>
 
   </head>
-
-  <body>
-    
+  
+<body>
     <div class="model-map-block">
       <div class="callout-wrapper">
         <div class="callout-box">
@@ -18,14 +17,13 @@ The models are expected to continue evolving, with updates incorporated into thi
     </div>
 
 
-    
-    <h3>EHDSHumanName → HumanName</h3>
-    <a> </a>
+
+    <h3>EHDSTelecom → ContactPoint</h3><a>  </a>
 
     <p></p>
     <p>
   This page explains how conceptual elements from the EHDS logical model are expressed
-  in the corresponding FHIR HumanName datatype used by this Implementation Guide.
+  in the corresponding FHIR ContactPoint datatype used by this Implementation Guide.
     </p>
     <p></p>
 
@@ -35,14 +33,14 @@ The models are expected to continue evolving, with updates incorporated into thi
       <ul>
         <li>
           <strong>Source logical model:</strong>
-          <a href="https://www.xt-ehr.eu/fhir/models/1.0.0/StructureDefinition-EHDSHumanName.html" target="_blank">
-        EHDSHumanName
+          <a href="{{ ehdsModelsBase }}StructureDefinition-EHDSTelecom.html" target="_blank">
+        EHDSTelecom
           </a>
         </li>
         <li>
           <strong>Target FHIR datatype:</strong>
-          <a href="https://hl7.org/fhir/datatypes.html#HumanName">
-        HumanName
+          <a href="https://hl7.org/fhir/datatypes.html#ContactPoint">
+        ContactPoint
           </a>
         </li>
       </ul>
@@ -50,14 +48,17 @@ The models are expected to continue evolving, with updates incorporated into thi
 
     <p></p>
 
+
+
+
     <div class="table-wrap">
-      <table summary="EHDSHumanName → HumanName">
-        <caption>EHDSHumanName → HumanName</caption>
+      <table summary="EHDSTelecom → ContactPoint">
+        <caption>EHDSTelecom → ContactPoint</caption>
         <thead>
           <tr>
-            <th colspan="1" class="src-head">EHDSHumanName (Logical Model)</th>
+            <th colspan="1" class="src-head">EHDSTelecom (Logical Model)</th>
             <th class="relhead">Relationship</th>
-            <th colspan="3" class="tgt-head">HumanName</th>
+            <th colspan="3" class="tgt-head">ContactPoint</th>
           </tr>
           <tr>
             <th class="src-sub">Element</th>
@@ -74,49 +75,25 @@ The models are expected to continue evolving, with updates incorporated into thi
             <td>use</td>
             
             <td>equivalent</td>
-            <td>HumanName</td><td>use</td>
-            
-            <td>e.g. official, usual, nickname.</td>
-          </tr>
-          <tr>
-            <td>text</td>
-            
-            <td>equivalent</td>
-            <td>HumanName</td><td>text</td>
-            
-            <td>Typically a single string.</td>
-          </tr>
-          <tr>
-            <td>family</td>
-            
-            <td>equivalent</td>
-            <td>HumanName</td><td>family</td>
+            <td>ContactPoint</td><td>use</td>
             
             <td></td>
           </tr>
           <tr>
-            <td>given</td>
+            <td>type</td>
             
             <td>equivalent</td>
-            <td>HumanName</td><td>given</td>
+            <td>ContactPoint</td><td>system</td>
             
-            <td>Array in FHIR.</td>
+            <td></td>
           </tr>
           <tr>
-            <td>prefix</td>
+            <td>value</td>
             
             <td>equivalent</td>
-            <td>HumanName</td><td>prefix</td>
+            <td>ContactPoint</td><td>value</td>
             
-            <td>e.g. Dr, Prof, Sir.</td>
-          </tr>
-          <tr>
-            <td>suffix</td>
-            
-            <td>equivalent</td>
-            <td>HumanName</td><td>suffix</td>
-            
-            <td>e.g. Jr, MD, PhD.</td>
+            <td></td>
           </tr>
         </tbody>
       </table>

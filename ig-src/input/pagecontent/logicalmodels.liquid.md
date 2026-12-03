@@ -1,6 +1,6 @@
 ### EHDS Logical Data Models
 
-<blockquote class="dragon">
+<blockquote class="stu-note">
   <p><strong>⚠️ Under public comment:</strong> the EHDS logical information models referenced on this page are currently in public comment. The final version will be published by March 2027, together with the EHDS Implementing Acts. The models, and the profiles of this guide that realise them, may change until then.</p>
 </blockquote>
 
