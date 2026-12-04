@@ -43,17 +43,6 @@ Description: """This profile introduces essential constraints and extensions for
   * ^binding.extension[+].extension[+].url = "purpose"
   * ^binding.extension[=].extension[=].valueCode = #preferred
 //   * ^binding.extension[+].extension[+].url = "key"
-//   * ^binding.extension[=].extension[=].valueId = "96948958-8a49-472e-91ee-967b8545d27c"
-  * ^binding.extension[=].extension[+].url = "valueSet"
-  * ^binding.extension[=].extension[=].valueCanonical = $eHDSIAllergenNoDrug // Canonical(AllergensHdrVS)
-  * ^binding.extension[=].extension[+].url = "documentation"
-  * ^binding.extension[=].extension[=].valueMarkdown = "Type of the substance/product for MyHealth@EU"
-  * ^binding.extension[=].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
-  * ^binding.description = "Type of the substance/product expected to be used in MyHealth@EU"
-
-  * ^binding.extension[+].extension[+].url = "purpose"
-  * ^binding.extension[=].extension[=].valueCode = #preferred
-//   * ^binding.extension[+].extension[+].url = "key"
 //   * ^binding.extension[=].extension[=].valueId = "7dea14b1-5620-41b8-bb24-536541cdee0b"
   * ^binding.extension[=].extension[+].url = "valueSet"
   * ^binding.extension[=].extension[=].valueCanonical = "http://hl7.org/fhir/uv/ips/ValueSet/whoatc-uv-ips"
@@ -63,10 +52,6 @@ Description: """This profile introduces essential constraints and extensions for
   * ^binding.description = "Type of the substance/product, allergy or intolerance condition or a code for absent/unknown allergy."
 {% endif %}
 {% if isR5 %}
-  * ^binding.additional.purpose = #preferred
-  * ^binding.additional.valueSet = $eHDSIAllergenNoDrug
-  * ^binding.additional.documentation = "Type of the substance/product for MyHealth@EU"
-
   * ^binding.additional.purpose = #preferred
   * ^binding.additional.valueSet = "http://hl7.org/fhir/uv/ips/ValueSet/whoatc-uv-ips"
   * ^binding.additional.documentation = "Type of the substance/product, allergy or intolerance condition."
@@ -81,24 +66,6 @@ Description: """This profile introduces essential constraints and extensions for
 * reaction.substance from $eHDSIAllergenNoDrug (example)
 
 * reaction.manifestation from $allergy-reaction-uv-ips (preferred)
-
-{% if isR4 %}
-  * ^binding.extension[+].extension[+].url = "purpose"
-  * ^binding.extension[=].extension[=].valueCode = #preferred
-//   * ^binding.extension[+].extension[+].url = "key"
-//   * ^binding.extension[=].extension[=].valueId = "b32b88b4-89d9-4744-b356-dff033c16f82"
-  * ^binding.extension[=].extension[+].url = "valueSet"
-  * ^binding.extension[=].extension[=].valueCanonical = $eHDSIReactionAllergy
-  * ^binding.extension[=].extension[+].url = "documentation"
-  * ^binding.extension[=].extension[=].valueMarkdown = "Type of reaction (MyHealth@EU)"
-  * ^binding.extension[=].url = "http://hl7.org/fhir/tools/StructureDefinition/additional-binding"
-  * ^binding.description = "Type of allergy or intolerance reaction expected to be used in MyHealth@EU"
-{% endif %}
-{% if isR5 %}
-  * ^binding.additional.purpose = #preferred
-  * ^binding.additional.valueSet = $eHDSIReactionAllergy
-  * ^binding.additional.documentation = "Type of reaction (MyHealth@EU)"
-{% endif %}
 
 * reaction.severity ^short = "Reaction severity"
 * reaction.onset ^short = "Reaction onset"
