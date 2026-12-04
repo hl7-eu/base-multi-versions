@@ -33,6 +33,20 @@ jobs:
       - name: Install Sushi
         run: sudo npm install -g fsh-sushi
 
+      - name: Trust the IG template
+        # The IG publisher refuses to run a template that runs scripts unless
+        # it is trusted, and the template of this IG builds on
+        # fhir.base.template, which does. A runner starts without any
+        # settings, so the trust is recorded the way the publisher itself
+        # records it, in the FHIR settings file.
+        run: |
+          settings="$HOME/.fhir/fhir-settings.json"
+          mkdir -p "$(dirname "$settings")"
+          [ -f "$settings" ] || echo '{}' > "$settings"
+          jq '.trustedTemplates = ((.trustedTemplates // []) + ["fhir.base.template"] | unique)' "$settings" > "$settings.new"
+          mv "$settings.new" "$settings"
+          cat "$settings"
+
       - name: Preprocess and validate R4 IG
         run: |
           chmod u+x *.sh
@@ -53,6 +67,20 @@ jobs:
 
       - name: Install Sushi
         run: sudo npm install -g fsh-sushi
+
+      - name: Trust the IG template
+        # The IG publisher refuses to run a template that runs scripts unless
+        # it is trusted, and the template of this IG builds on
+        # fhir.base.template, which does. A runner starts without any
+        # settings, so the trust is recorded the way the publisher itself
+        # records it, in the FHIR settings file.
+        run: |
+          settings="$HOME/.fhir/fhir-settings.json"
+          mkdir -p "$(dirname "$settings")"
+          [ -f "$settings" ] || echo '{}' > "$settings"
+          jq '.trustedTemplates = ((.trustedTemplates // []) + ["fhir.base.template"] | unique)' "$settings" > "$settings.new"
+          mv "$settings.new" "$settings"
+          cat "$settings"
 
       - name: Preprocess and validate R5 IG
         run: |
@@ -165,6 +193,11 @@ jobs:
           # files from the whole tree and flattens them into the repository root.
           find ./igs/base-r4 -maxdepth 1 -name ".*" -not -name ".git" -not -name "." -not -name ".." -exec cp -r {} ./r4-repo/ \; 2>/dev/null || true
 
+          # The build scripts are only needed to build the IG locally from this
+          # repository. build.fhir.org reports scripts in the root of the
+          # repository it builds as an error, so they are left out.
+          rm -f ./r4-repo/_build.sh ./r4-repo/_build.bat
+
       - name: Commit and push R4 changes
         working-directory: ./r4-repo
         run: |
@@ -249,6 +282,11 @@ jobs:
           # above does not include them. Without -maxdepth 1 this collects hidden
           # files from the whole tree and flattens them into the repository root.
           find ./igs/base-r5 -maxdepth 1 -name ".*" -not -name ".git" -not -name "." -not -name ".." -exec cp -r {} ./r5-repo/ \; 2>/dev/null || true
+
+          # The build scripts are only needed to build the IG locally from this
+          # repository. build.fhir.org reports scripts in the root of the
+          # repository it builds as an error, so they are left out.
+          rm -f ./r5-repo/_build.sh ./r5-repo/_build.bat
 
       - name: Commit and push R5 changes
         working-directory: ./r5-repo

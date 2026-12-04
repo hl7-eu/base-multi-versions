@@ -2,7 +2,7 @@
 <div xmlns="http://www.w3.org/1999/xhtml">
   <head>
     <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
-    <title>EHDSImmunisation → ImmunizationEuCore</title>
+    <title>EHDSImmunisation → ImmunizationEuCore (Xt-EHR)</title>
 
   </head>
 
@@ -17,7 +17,15 @@
 
 
 
-    <h3>EHDSImmunisation → ImmunizationEuCore</h3>
+    <div class="model-map-block">
+      <div class="callout-wrapper">
+        <div class="callout-box">
+          <strong>Xt-EHR model:</strong> This page maps the logical models published by the
+          Xt-EHR Joint Action. </div>
+      </div>
+    </div>
+
+    <h3>EHDSImmunisation → ImmunizationEuCore (Xt-EHR)</h3>
     <a> </a>
 
     <p></p>
@@ -216,7 +224,7 @@
       </table>
     </div>
 
-    <p style="margin-top:2rem;color:#555;"> Return to overview: <a href="modelmap.html">EHDS Logical
+    <p style="margin-top:2rem;color:#555;"> Return to overview: <a href="modelmap-xtehr.html">EHDS Logical
       Models → FHIR Profiles</a>
     </p>
   </body>

@@ -2,7 +2,7 @@
 <div xmlns="http://www.w3.org/1999/xhtml">
   <head>
     <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
-    <title>EHDSOrganisation → OrganizationEuCore</title>
+    <title>EHDSOrganisation → OrganizationEuCore (Xt-EHR)</title>
 
   </head>
   <body>
@@ -16,7 +16,15 @@ The models are expected to continue evolving, with updates incorporated into thi
       </div>
     </div>
     
-    <h3>EHDSOrganisation → OrganizationEuCore</h3><a>  </a>
+    <div class="model-map-block">
+      <div class="callout-wrapper">
+        <div class="callout-box">
+          <strong>Xt-EHR model:</strong> This page maps the logical models published by the
+          Xt-EHR Joint Action. </div>
+      </div>
+    </div>
+
+    <h3>EHDSOrganisation → OrganizationEuCore (Xt-EHR)</h3><a>  </a>
 
     <p></p>
     <p>
@@ -124,7 +132,7 @@ The models are expected to continue evolving, with updates incorporated into thi
     </div>
 
     <p style="margin-top:2rem;color:#555;">
-      Return to overview: <a href="modelmap.html">EHDS Logical Models → FHIR Profiles</a>
+      Return to overview: <a href="modelmap-xtehr.html">EHDS Logical Models → FHIR Profiles</a>
     </p>
   </body>
 </div>
